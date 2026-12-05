@@ -14,7 +14,7 @@ I later split the calendar out as Lobby Calendar, a standalone Docker app with s
 
 ## Scottflix screenshots
 
-These are rendered from the live app's own pages. The now-playing poster and details are from a real movie playing at the time. Calendar events, sync user names and titles, and the sync libraries are demo data, and anything about my network or home is left out.
+These are rendered from the live app's own pages. The now-playing poster and details are from a real movie playing at the time. Sync titles, posters, and library names are from a real sync run; account names on that page are generic. Calendar events are demo data. Anything about my network or home is left out.
 
 | | |
 |---|---|
@@ -24,10 +24,10 @@ These are rendered from the live app's own pages. The now-playing poster and det
 
 | |
 |---|
-| <img src="images/sync-desktop.png" width="640" alt="Scottflix Sync desktop page with demo data"><br>**Sync** on the desktop (demo data): daily sync, recent changes, and library settings. |
-| <img src="images/sync-desktop-preview.png" width="640" alt="Scottflix Sync Preview on the desktop with demo data"><br>**Sync Preview** (desktop, demo data): a banner shows how many titles would change, before anything is written. |
-| <img src="images/sync-desktop-libraries.png" width="640" alt="Scottflix Sync library settings on the desktop with demo data"><br>**Sync libraries** (desktop, demo data): choose which movie and TV libraries are included. |
-| <img src="images/sync-desktop-attention.png" width="640" alt="Scottflix Sync needs-attention view on the desktop with demo data"><br>**Needs attention** (desktop, demo data): titles Sync skipped because it found more than one possible match. |
+| <img src="images/sync-desktop.png" width="640" alt="Scottflix Sync desktop page"><br>**Sync** on the desktop: daily sync, recent changes with artwork, and library settings. |
+| <img src="images/sync-desktop-preview.png" width="640" alt="Scottflix Sync Preview on the desktop"><br>**Sync Preview** on the desktop: a banner shows how many titles would change, before anything is written. |
+| <img src="images/sync-desktop-libraries.png" width="640" alt="Scottflix Sync library settings on the desktop"><br>**Sync libraries** on the desktop: choose which movie and TV libraries are included. |
+| <img src="images/sync-desktop-attention.png" width="640" alt="Scottflix Sync needs-attention view on the desktop"><br>**Needs attention** on the desktop: titles Sync skipped because it found more than one possible match. |
 | <img src="images/lobby-card-now-playing.png" width="640" alt="Lobby Card now playing"><br>**Lobby Card** on a wall display: poster, logo, ratings, format badges and when the movie ends. |
 | <img src="images/lobby-calendar-christmas.png" width="640" alt="Lobby Calendar in the Christmas theme"><br>**Lobby Calendar** in its Christmas theme, with demo events. |
 | <img src="images/lobby-card-idle.png" width="640" alt="Lobby Card idle logo screen"><br>The idle screen when nothing is playing. |
