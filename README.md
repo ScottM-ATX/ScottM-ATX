@@ -12,6 +12,26 @@ From my phone I control an R_Volution player. A few screens around the house sho
 
 I later split the calendar out as Lobby Calendar, a standalone Docker app with seasonal themes, so it can run on its own.
 
+## Scottflix screenshots
+
+These are rendered from the live app's own pages. The now-playing poster and details are from a real movie playing at the time. Calendar events, sync user names and titles, and the sync libraries are demo data, and anything about my network or home is left out.
+
+| | |
+|---|---|
+| <img src="images/controller-playing.png" width="260" alt="Scottflix Controller on a phone while a movie plays"><br>**Controller** on my phone mid-movie: transport, navigation pad and status. | <img src="images/controller-lighting-shortcuts.png" width="260" alt="Controller lighting shortcuts sheet"><br>**Lighting shortcuts:** Movie Experience and Movie Over buttons that trigger Home Assistant automations. |
+| <img src="images/guest-controller.png" width="260" alt="Scottflix Guest Controller"><br>**Guest Controller:** a stripped-down remote for visitors with the now-playing art, end time, play/pause and volume. | <img src="images/sync-service-demo-data.png" width="260" alt="Scottflix Sync page with demo data"><br>**Sync** keeps watched status in step between Plex and Jellyfin each night, with Preview and undo (demo data). |
+| <img src="images/settings-playback.png" width="260" alt="Scottflix settings for playback and Movie Over"><br>**Settings:** auto Movie Experience and Movie Over, minimum movie length, and credits sync. | <img src="images/custom-logos.png" width="260" alt="Scottflix custom logos and badge order page"><br>**Logos page:** choose badge order, hide badges, make them white or replace them (default badges shown). |
+
+| |
+|---|
+| <img src="images/lobby-card-now-playing.png" width="640" alt="Lobby Card now playing"><br>**Lobby Card** on a wall display: poster, logo, ratings, format badges and when the movie ends. |
+| <img src="images/lobby-calendar-christmas.png" width="640" alt="Lobby Calendar in the Christmas theme"><br>**Lobby Calendar** in its Christmas theme, with demo events. |
+| <img src="images/lobby-card-idle.png" width="640" alt="Lobby Card idle logo screen"><br>The idle screen when nothing is playing. |
+
+**Guest Controller.** A separate, simpler link for visitors that shows what's playing and only has play/pause and volume. It's a convenience for guests, not a lock. It installs as its own home-screen app.
+
+**Sync.** A once-a-day job (3:30 AM) that copies watched status between my Plex and Jellyfin libraries, with a primary service, per-library switches, Preview before it writes and Undo for the last run.
+
 ## What's next
 
 I'm starting on backup and disaster recovery for the lab: a way to rebuild the server and its apps on a new box, installable Scottflix packages at major releases, and a smart movie-file backup that only copies what changed.
@@ -19,14 +39,3 @@ I'm starting on backup and disaster recovery for the lab: a way to rebuild the s
 I also started a small read-only vehicle dashboard in the same self-hosted style. It's still early — design and data sources, not a live app yet.
 
 [X @Scott_McInnis](https://x.com/Scott_McInnis)
-
-<!--
-Screenshot ideas to add later (not included yet):
-
-1. Scottflix Controller on a phone (portrait), mid-movie: poster, title, transport controls, and the Movie Experience / Movie Over lighting buttons.
-2. Lobby Card now-playing, landscape, on one of the lobby screens: artwork, title, and end time. A movie is clearer than a TV episode.
-3. Lobby Calendar in landscape with the current seasonal theme (Christmas as of early December: garland, presents, evergreen branches, soft snow).
-4. Optional: the same Lobby Card with the doorbell pop-up, cropped so the card UI is visible but the house and anyone at the door are not identifiable.
-
-These four views (phone Controller, Lobby Card, Calendar) already appeared on a one-pager Scott approved in October. Avoid screenshots that show local URLs, IPs, settings/tokens, or the interior layout of the house more than necessary.
--->
