@@ -19,11 +19,15 @@ These are rendered from the live app's own pages. The now-playing poster and det
 | | |
 |---|---|
 | <img src="images/controller-playing.png" width="260" alt="Scottflix Controller on a phone while a movie plays"><br>**Controller** on my phone mid-movie: transport, navigation pad and status. | <img src="images/controller-lighting-shortcuts.png" width="260" alt="Controller lighting shortcuts sheet"><br>**Lighting shortcuts:** Movie Experience and Movie Over buttons that trigger Home Assistant automations. |
-| <img src="images/guest-controller.png" width="260" alt="Scottflix Guest Controller"><br>**Guest Controller:** a stripped-down remote for visitors with the now-playing art, end time, play/pause and volume. | <img src="images/sync-service-demo-data.png" width="260" alt="Scottflix Sync page with demo data"><br>**Sync** keeps watched status in step between Plex and Jellyfin each night, with Preview and undo (demo data). |
-| <img src="images/settings-playback.png" width="260" alt="Scottflix settings for playback and Movie Over"><br>**Settings:** auto Movie Experience and Movie Over, minimum movie length, and credits sync. | <img src="images/custom-logos.png" width="260" alt="Scottflix custom logos and badge order page"><br>**Logos page:** choose badge order, hide badges, make them white or replace them (default badges shown). |
+| <img src="images/guest-controller.png" width="260" alt="Scottflix Guest Controller"><br>**Guest Controller:** a stripped-down remote for visitors with the now-playing art, end time, play/pause and volume. | <img src="images/settings-playback.png" width="260" alt="Scottflix settings for playback and Movie Over"><br>**Settings:** auto Movie Experience and Movie Over, minimum movie length, and credits sync. |
+| <img src="images/custom-logos.png" width="260" alt="Scottflix custom logos and badge order page"><br>**Logos page:** choose badge order, hide badges, make them white or replace them (default badges shown). | |
 
 | |
 |---|
+| <img src="images/sync-desktop.png" width="640" alt="Scottflix Sync desktop page with demo data"><br>**Sync** on the desktop (demo data): daily sync, recent changes, and library settings. |
+| <img src="images/sync-desktop-preview.png" width="640" alt="Scottflix Sync Preview on the desktop with demo data"><br>**Sync Preview** (desktop, demo data): a banner shows how many titles would change, before anything is written. |
+| <img src="images/sync-desktop-libraries.png" width="640" alt="Scottflix Sync library settings on the desktop with demo data"><br>**Sync libraries** (desktop, demo data): choose which movie and TV libraries are included. |
+| <img src="images/sync-desktop-attention.png" width="640" alt="Scottflix Sync needs-attention view on the desktop with demo data"><br>**Needs attention** (desktop, demo data): titles Sync skipped because it found more than one possible match. |
 | <img src="images/lobby-card-now-playing.png" width="640" alt="Lobby Card now playing"><br>**Lobby Card** on a wall display: poster, logo, ratings, format badges and when the movie ends. |
 | <img src="images/lobby-calendar-christmas.png" width="640" alt="Lobby Calendar in the Christmas theme"><br>**Lobby Calendar** in its Christmas theme, with demo events. |
 | <img src="images/lobby-card-idle.png" width="640" alt="Lobby Card idle logo screen"><br>The idle screen when nothing is playing. |
